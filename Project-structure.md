@@ -1,6 +1,6 @@
 Project is using Standard Directory Layout of Maven based projects. 
 
-JSP pages are located in **/webapp ** folder which also contains subdirectories for CSS and JS files.
+JSP pages are located in **/webapp** folder which also contains subdirectories for CSS and JS files.
 
 Project is further structured into Java packages.
 * **cz.muni.fi.pb138.cv.common** - contains SpringConfig.file. Spring is used for instantiations of service classes as well as configuring the whole application according to values in properties file.
