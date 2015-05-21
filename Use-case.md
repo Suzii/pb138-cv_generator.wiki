@@ -1,4 +1,4 @@
-# New user #
+### A. New User ###
 1. User creates an account on signup page. Application ensures there are no two users with same login.
 2. After successfull account creation, User is redirected to edit page and blank form is displayed.
 3. User fills in the form. Basic data validation is done realtime in the user browser using JavaScript. 
@@ -13,3 +13,8 @@
 9. In a few seconds, PDF of User's CV will be downloaded.
 10.1. User logs out.
 10.2. User goes back to edit page and repeats the proces from step 3.
+
+### B. Existing User ###
+1. User logs in on login page.
+2. User is redirected to edit page and the form is already prefilled with previously saved content, which was loaded from the database.
+3. User follows steps 3. - 10. from part A.
