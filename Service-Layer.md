@@ -30,4 +30,4 @@ The class take care of saving cv from web application. By the saving are made th
 
 Loading of Cv is made in reverse order without validating.
 
-This class provided generating the PDF file of CV. First XML file of cv is transformed to tex file using XSLT transformation. Langauge of cv (sk/en) is injected into transformation. Then process with parameters of path to pdflatex.exe folder and absolute path to tex file is builded. When the process is started PDF Cv is generated with some other files. After downloaded PDF through web application all unnecessary files are deleted.
+This class provided generating the PDF file of CV. First XML file of cv is transformed to tex file using XSLT transformation. Langauge of cv (sk/en) is injected into transformation. Then process with parameters of path to pdflatex.exe folder (which was given in constructor) and absolute path to tex file is builded. When the process is started PDF Cv is generated with some other files. After downloaded PDF through web application all unnecessary files are deleted.
