@@ -11,9 +11,9 @@
 7. User chooses language of the resulting CV by picking one of supported languages form the drop-down list.
 8. User clicks on "Download PDF" button.
 9. In a few seconds, PDF of User's CV will be downloaded.
-10.
-    1. User logs out.
-    2. User goes back to edit page and repeats the proces from step 3.
+10. User can then:
+    1. log out,
+    2. go back to edit page and repeats the proces from step 3.
 
 ### B. Existing User ###
 1. User logs in on login page.
