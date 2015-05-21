@@ -20,10 +20,14 @@ Registering of new users is also available, but each login must be unique.
 
 ***
 ## CvService
-CvService class is used for work with Cv of users.The class take care of saving cv from web application:
+CvService class is used for work with Cv of users. Constructor takes as arguments path to database folder and also path to pdflatex.exe folder.
+
+The class take care of saving cv from web application. By the saving are made these processes:
 
 1. Transform Json to XML.
 2. Validate XML with given XML Schema.
 3. If XML is valid then is saved to the database with name : "login".xml. 
 
-Loading Cv is made in reverse order without validating.
+Loading of Cv is made in reverse order without validating.
+
+This class provided generating the PDF file of CV. First XML file of cv is transformed to tex file using XSLT transformation. Langauge of cv (sk/en) is injected into transformation. Then process with parameters of path to pdflatex.exe folder and absolute path to tex file is builded. When the process is started PDF Cv is generated with some other files. After downloaded PDF through web application all unnecessary files are deleted.
