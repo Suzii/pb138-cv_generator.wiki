@@ -20,3 +20,7 @@ Registering of new users is also available, but each login must be unique.
 
 ***
 ## CvService
+CvService class is used for work with Cv of users.The class take care of saving cv from web application:
+1. Transform Json to XML.
+2. Validate XML with given XML Schema.
+3. If XML is valid then is saved to the database with name : "login".xml. 
