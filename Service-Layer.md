@@ -14,7 +14,9 @@ UserService class is used for work with database of users.Path to database is gi
 
 When user tries to log in, service checks if user already exists in database and then verifies his credentials. Values of login and passwrod hash are getted from XML file using XPath. 
 
-Hashing is done using PasswordHash class, which was downloaded with licencies. Class used PBKDF2 salted password hashing to keep password safe and sound (example of password hash for "anicka" : 1000:b68e1c104aa09597830401cc4a8e67c0c3b8b8d7ed64f65e:027b02be78a738c8072de181d5ab970cd2369ffa8dc20e0d). Registering of new users is also available, but each login must be unique.
+Hashing is done using PasswordHash class, which was downloaded with licencies. Class used PBKDF2 salted password hashing to keep password safe and sound (example of password hash for "anicka" : 1000:b68e1c104aa09597830401cc4a8e67c0c3b8b8d7ed64f65e:027b02be78a738c8072de181d5ab970cd2369ffa8dc20e0d). 
+
+Registering of new users is also available, but each login must be unique.
 
 ***
 ## CvService
