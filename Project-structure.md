@@ -6,7 +6,7 @@ Project is further structured into Java packages.
 * **cz.muni.fi.pb138.cv.common** - contains SpringConfig.file. Spring is used for instantiations of service classes as well as configuring the whole application according to values in properties file.
 * **cz.muni.fi.pb138.cv.servlets** - constains Java servlets
 * **cz.muni.fi.pb138.cv.servlets.utils** - contains some util files for servlets for better unit testing
-* **cz.muni.fi.pb138.cv.service** - contains CvService.java and UserService.java intergaces and their implementations. Mocked implementations are also included, which were used in early stages of development and are also used in unit tests of servlets util classes.
+* **cz.muni.fi.pb138.cv.service** - contains CvService and UserService interfaces and their implementations. Mocked implementations are also included, and were utilized in early stages of development and are also used in unit tests of servlets util classes.
 * **cz.muni.fi.pb138.cv.transformation** - contains Xml2Json and Json2Xml interfaces and their implementations.
 
 Test packages are placed in test/ directory.
