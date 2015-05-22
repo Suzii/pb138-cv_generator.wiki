@@ -21,4 +21,4 @@ Xml2Json class is used for converting data in xml form to json. Converted Json i
 - method used for converting data from json object
 
 # XML Schema
-XML Schema is used for validating xml document. XML schema describes elements, attibutes and values which are allowed in xml. Befor any data is stored on disc Xml schema is runned for checking validity and after validating we have only valid data on disc.
+XML Schema is used for validating xml document. XML schema describes elements, attibutes and values which are allowed in xml. Before any data is stored on disc Xml schema is runned for checking validity and after validating we have only valid data on disc.
