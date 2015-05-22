@@ -18,6 +18,10 @@ Hashing is done using PasswordHash class, which was downloaded with licencies. C
 
 Registering of new users is also available, but each login must be unique.
 
+PasswordHash class source:
+ * Author: havoc AT defuse.ca
+ * www: http://crackstation.net/hashing-security.htm
+
 ***
 ## CvService
 CvService class is used for work with Cv of users. Constructor takes as arguments path to database folder and also path to pdflatex.exe folder.
@@ -26,7 +30,7 @@ The class take care of saving cv from web application. By the saving are made th
 
 1. Transform Json to XML.
 2. Validate XML with given XML Schema.
-3. If XML is valid then is saved to the database with name : "login".xml. 
+3. If XML is valid then is saved to the database with name : <login>.xml. 
 
 Loading of Cv is made in reverse order without validating.
 
