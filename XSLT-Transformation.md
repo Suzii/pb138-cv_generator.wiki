@@ -4,9 +4,8 @@ Both files can be found on [_cv-generator/src/main/java/cz/muni/fi/pb138/cv/tran
 This file [xml-to-tex.xsl](https://github.com/Suzii/pb138-cv_generator/blob/master/cv-generator/src/main/java/cz/muni/fi/pb138/cv/transformation/xml-to-tex.xsl) is used for transformation from input XML file, which meets terms of [XML Schema](https://github.com/Suzii/pb138-cv_generator/blob/master/cv-generator/src/main/resources/TestData/pb138-database/Utils/cv.xsd) into output LaTeX file. Output method for this stylesheet is _text_. 
 
 ## Internationalisation
-As mentioned above, template is using internationalisation. This time, two languages are available. English and slovak language. When XSLT processor process templates and produces output LaTeX file, all string constants (e.g. Curriculum vitae, Personal details ...) are being fetched from separate file [texts.xml](https://github.com/Suzii/pb138-cv_generator/blob/master/cv-generator/src/main/java/cz/muni/fi/pb138/cv/transformation/texts.xml). This solution is very comfortable for further language extensions, since there is not need to modify existing template, you only need to define new element language with it´s id. An example could look like
+As mentioned above, template is using internationalisation. This time, two languages are available. English and slovak language. When XSLT processor process templates and produces output LaTeX file, all string constants (e.g. Curriculum vitae, Personal details ...) are being fetched from separate file [texts.xml](https://github.com/Suzii/pb138-cv_generator/blob/master/cv-generator/src/main/java/cz/muni/fi/pb138/cv/transformation/texts.xml). To obtain data from another file is used XPath expression with calling function document(´´). This solution is very comfortable for further language extensions, since there is not need to modify existing template, you only need to define new element language with it´s id. An example could look like
 
--------document(´´)------
 
     <language id="de">
         
