@@ -1,4 +1,4 @@
-The application [WAR file](https://github.com/Suzii/pb138-cv_generator/tree/master/application-war-file) is included in root directory of the project. 
+The application [WAR file](https://github.com/Suzii/pb138-cv_generator/blob/master/application-deploy/cv-generator-1.0-SNAPSHOT.war) is included in root directory of the project. 
 To run the CV Generator web app locally, it is required, that your PC has installed:
 * Tomcat
 * PdfLaTeX
@@ -11,6 +11,6 @@ To do this, open properties file **cv-generator/src/main/resources/cvgenerator.p
 * database.folder -- absolute path to pb138-database which should have been downloaded by now
 * latex.folder -- absolute path to the pdflatex.bin of your TeX distribution
 
-The initial configuration of the application should now be finished. You can now deploy the WAR file to the webapps of your Tomcat distribution, ot if you cloned whole repository, build the source codes and run the application.
+The initial configuration of the application should now be finished. You can now deploy the WAR file to the webapps of your Tomcat distribution, or if you cloned whole repository, build the source codes and run the application.
 
 Enjoy :)
