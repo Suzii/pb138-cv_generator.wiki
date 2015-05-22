@@ -1,8 +1,7 @@
 The root of this repository contains following directories:
-* [**JavaDoc/apidocs**](https://github.com/Suzii/pb138-cv_generator/tree/master/JavaDoc/apidocs)
- - contains JavaDoc documentation of the project.
-* [**application-deploy](https://github.com/Suzii/pb138-cv_generator/tree/master/application-deploy) - contains files necessary for deployment of the application
-* [**cv-generator**](https://github.com/Suzii/pb138-cv_generator/tree/master/cv-generator) - contains all project cource codes
+* [**JavaDoc/apidocs**](https://github.com/Suzii/pb138-cv_generator/tree/master/JavaDoc/apidocs) - contains JavaDoc documentation of the project.
+* [**application-deploy](https://github.com/Suzii/pb138-cv_generator/tree/master/application-deploy) - contains files necessary for deployment of the application.
+* [**cv-generator**](https://github.com/Suzii/pb138-cv_generator/tree/master/cv-generator) - contains all project cource codes.
 * [**pb138-database**](https://github.com/Suzii/pb138-cv_generator/tree/master/pb138-database) - contains database files and util files like XML Schema and XSLT Transformation necessary for application to run properly. This directory should be referenced from application properties file. For more info, visit [App configuration page](https://github.com/Suzii/pb138-cv_generator/wiki/Application-configuration).
 * [**sample_data**](https://github.com/Suzii/pb138-cv_generator/tree/master/sample_data) - contains sample XML, JSON, XSLT Transformation, XML Schema and resulting PDF files.
 * [**defence**](https://github.com/Suzii/pb138-cv_generator/tree/master/defence) - contains files used for project defence including screenshots and PDF presentation.
