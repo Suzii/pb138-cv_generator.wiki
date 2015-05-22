@@ -19,7 +19,7 @@ Hashing is done using PasswordHash class, which was downloaded with licencies. C
 Registering of new users is also available, but each login must be unique.
 
 PasswordHash class source:
- * Author: havoc AT defuse.ca
+ * Author: Taylor Hornby, havoc AT defuse.ca
  * www: http://crackstation.net/hashing-security.htm
 
 ***
