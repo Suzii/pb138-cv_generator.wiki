@@ -8,12 +8,17 @@ As mentioned above, template is using internationalisation. This time, two langu
 
 -------document(´´)------
 
-`<language id="de">
-<curriculum-vitae>Lebenslauf</curriculum-vitae>
-<personal-details>PERSÖNLICHE DETAILEN</personal-details>
-<education>AUSBILDUNG</education>
-...
-</language>`
+    <language id="de">
+        
+        <curriculum-vitae>Lebenslauf</curriculum-vitae>
+
+        <personal-details>PERSÖNLICHE DETAILEN</personal-details>
+
+        <education>AUSBILDUNG</education>
+
+        ...
+
+    </language>
 
 ## Calling of template
 To call the template you need to add a parameter specifying output language, otherwise default language is english. Deciding which language to select is based on XPath expression, when is searching for an element <language> with id equals to the id specified in parameter. E.g.
