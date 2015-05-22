@@ -27,4 +27,4 @@ To call the template you need to add a parameter specifying output language, oth
 
 ## Output LaTeX file
 
-Output LaTeX file is mostly based on online accessible [file](https://www.overleaf.com/latex/templates/your-new-cv/xqzhcmqkqrtw#.VV7360_tlBd). For purpose of our project the LaTeX template was modified to meet our needs by modifying existing commands and adding new one. Sample LaTeX output can be found [here](https://github.com/Suzii/pb138-cv_generator/blob/master/sample_data/output.tex) and this file after transformation [here](https://github.com/Suzii/pb138-cv_generator/blob/master/sample_data/output.pdf)
+Output LaTeX file is mostly based on online accessible [file](https://www.overleaf.com/latex/templates/your-new-cv/xqzhcmqkqrtw#.VV7360_tlBd). For purpose of our project the LaTeX template was modified to meet our needs by modifying existing commands and adding new one. Sample LaTeX output can be found [here](https://github.com/Suzii/pb138-cv_generator/blob/master/sample_data/output.tex) and this file after transformation [here](https://github.com/Suzii/pb138-cv_generator/blob/master/sample_data/output.pdf).
