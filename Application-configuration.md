@@ -2,6 +2,7 @@ The application [WAR file](https://github.com/Suzii/pb138-cv_generator/tree/mast
 To run the CV Generator web app locally, it is required, that your PC has installed:
 * Tomcat
 * PdfLaTeX
+
 You also have to download the directory [pb138-database](https://github.com/Suzii/pb138-cv_generator/blob/master/application-deploy/pb138-database.rar) containing additinal files that are requided for application to work properly. 
 
 The initial configuration of application is required after downloading the above mentioned files. It is necesarry to specify paths to your pdflatex.bin and tell the application the exact location of its database.
