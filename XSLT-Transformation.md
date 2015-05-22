@@ -19,7 +19,7 @@ As mentioned above, template is using internationalisation. This time, two langu
 
     </language>
 
-## Calling of template
+## Calling of the template
 To call the template you need to add a parameter specifying output language, otherwise default language is english. Deciding which language to select is based on XPath expression, when is searching for an element <language> with id equals to the id specified in parameter. E.g.
 `//language[@id = $cv-language]`. After this we only need to specify the element, whose text content will be on output e.g. `/name` and the output text constant will be in required language. To sum up the whole element is 
 
