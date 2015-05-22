@@ -21,6 +21,10 @@ As mentioned above, template is using internationalisation. This time, two langu
 
 ## Calling of template
 To call the template you need to add a parameter specifying output language, otherwise default language is english. Deciding which language to select is based on XPath expression, when is searching for an element <language> with id equals to the id specified in parameter. E.g.
-`//language[@id = $cv-language]`. After this we only need to specify the element, whose text content will be on output e.g. `/name` and the output text constant will be in required language. To sum up the whole element is `<xsl:value-of select="$texts//language[@id = $cv-language]/name" />`
+`//language[@id = $cv-language]`. After this we only need to specify the element, whose text content will be on output e.g. `/name` and the output text constant will be in required language. To sum up the whole element is 
+
+`<xsl:value-of select="$texts//language[@id = $cv-language]/name" />`
 
 ## Output LaTeX file
+
+Output LaTeX file is mostly based on online accessible [file](https://www.overleaf.com/latex/templates/your-new-cv/xqzhcmqkqrtw#.VV7360_tlBd). For purpose of our project the LaTeX template was modified to meet our needs by modifying existing commands and adding new one.
