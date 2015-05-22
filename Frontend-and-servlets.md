@@ -29,6 +29,11 @@ The application backend is written in Java using Servlets API. Servlets logic en
 
 In edit.jsp and profile.jsp, the JSON object containing CV of logged in user is injected into a JavaScript property. It is later utilized by AngularJS framework.
 
+### HTML5
+HTML pages use HTML5 standard. The biggest advantage is the form validation using HTML5 iput type attribute values. Together with AngularJS and Bootstrap CSS this ensures seamless user experience of client side validation with direct indication of invalid data enterd.
+
+Since AngularJS uses many custom attributes, "data-" prefix was added so that all pages are HTML5 valid.
+
 ### AngularJS
 AngularJS framework is utilized on edit.jsp and profile.jsp pages. It handles all the work with form data on edit.jsp. It was chosen because of it MVC architecture and easy data binding which requires only adding additional HTML attributes. 
 
