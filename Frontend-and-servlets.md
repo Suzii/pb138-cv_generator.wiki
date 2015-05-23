@@ -1,9 +1,9 @@
-According to he assignment, the application should support creation of user accounts, saving and later editing created CVs by the user. 
+According to the assignment, the application should support creation of user accounts, saving and later editing created CVs by the user. 
 
 ## Web interface
-The web interface basicaly consists of four web pages:
+The web interface consists of four web pages:
 ### login page 
-Already registed user is able to log in and edit existing CV. User can also move to sign-up page in case he wants to create a new account.
+Already registed user is able to log in and is redirected to edit page. User can also move to sign-up page in case he wants to create a new account.
 
 
 ### sign-up page
@@ -16,12 +16,12 @@ If the user's CV is already present in the database, the form will be prefilled 
 
 After filling in all necessary fields, user can click on "Save" button. First validation is done on the client side using JavaScript. If an error occures, user is informed about it by inline error message and the errorneous fields will have red border.
 
-Additional validation takes place on the server side. The CvServiceImpl.java class is used here, precisely its checkValidity method. The user data in form of XMl document is validated by XML schema. If any invalid content is found (which should not happen because of extensive JavaScript validation), the error message with schema validation result is displayed to user. He can the accordingly fix the invalid from content and try to save the data once more. No prefilled content is lost.
+Additional validation takes place on the server side. The CvServiceImpl.java class is used here, precisely its checkValidity method. The user data in form of XMl document is validated by XML schema. If any invalid content is found (which should not happen because of extensive JavaScript validation), the error message with schema validation result is displayed to user. He can then accordingly fix the invalid from content and try to save the data once more. No prefilled content is lost.
 
 Once valid form is saved, the XML file is stored in database. User can then move to profile page.
 
 ### profile page
-Contains basic contact information about logged in user. User can download his CV here. He can also select the language it the resulting CV. Currently supported languages are English and Slovak. After selecting the language and pressing the "Download" button, servlets call methos for generating the CV and the PDF file is downloaded by the browser.
+Contains basic contact information about logged in user. User can download his CV here. He can also select the language of the resulting CV. Currently supported languages are English and Slovak. After selecting the language and pressing the "Download" button, servlets call methos for generating the CV and the PDF file is downloaded by the browser.
 
 ## Technologies
 ### JSP and Java Servlets
@@ -30,7 +30,7 @@ The application backend is written in Java using Servlets API. Servlets logic en
 In edit.jsp and profile.jsp, the JSON object containing CV of logged in user is injected into a JavaScript property. It is later utilized by AngularJS framework.
 
 ### HTML5
-HTML pages use HTML5 standard. The biggest advantage is the form validation using HTML5 iput type attribute values. Together with AngularJS and Bootstrap CSS this ensures seamless user experience of client side validation with direct indication of invalid data enterd.
+HTML pages use HTML5 standard. The biggest advantage is the form validation using HTML5 iput type attribute values. Together with AngularJS and Bootstrap CSS this ensures seamless user experience of client side validation with direct indication of invalid input.
 
 Since AngularJS uses many custom attributes, "data-" prefix was added so that all pages are HTML5 valid.
 
